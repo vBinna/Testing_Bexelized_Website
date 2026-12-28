@@ -1,14 +1,23 @@
 document.addEventListener('DOMContentLoaded', () => {
   const container = document.getElementById('latest-six');
-  if (!container || typeof products === 'undefined') return;
-  // Keep the existing product order and source images intact; show the first six entries as the current featured set.
-  products.slice(0, 6).forEach(product => {
-    const image = product.variants?.[0]?.image || product.image;
+  if (!container) return;
+
+  const featuredImages = [
+    { src: 'images/A1.png', alt: 'Featured Bexelized creation 1' },
+    { src: 'images/A2.webp', alt: 'Featured Bexelized creation 2' },
+    { src: 'images/A3.webp', alt: 'Featured Bexelized creation 3' }
+  ];
+
+  featuredImages.forEach(item => {
     const card = document.createElement('a');
     card.className = 'latest-six-card';
     card.href = 'collection.html';
-    const img = document.createElement('img'); img.src = image; img.alt = product.name; img.loading = 'lazy';
-    const name = document.createElement('span'); name.textContent = product.name;
-    card.append(img, name); container.appendChild(card);
+
+    const img = document.createElement('img');
+    img.src = item.src;
+    img.alt = item.alt;
+    img.loading = 'lazy';
+    card.appendChild(img);
+    container.appendChild(card);
   });
 });
