@@ -694,3 +694,58 @@ h1, h2 { font-family: "Outfit", sans-serif; }
     flex-basis: 110px;
   }
 }
+
+
+.workshop-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.workshop-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.workshop-card-content h3 {
+    margin-bottom: 12px;
+}
+
+.workshop-specs {
+    display: grid;
+    gap: 16px;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(73, 48, 68, 0.15);
+}
+
+.workshop-specs strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #493044;
+}
+
+.workshop-specs p {
+    margin: 0;
+}
+
+.workshop-colors {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.workshop-colors span {
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background-color: var(--swatch);
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 0 1px rgba(73, 48, 68, 0.15);
+    display: inline-block;
+}
