@@ -749,3 +749,28 @@ h1, h2 { font-family: "Outfit", sans-serif; }
     box-shadow: 0 0 0 1px rgba(73, 48, 68, 0.15);
     display: inline-block;
 }
+
+/* Collection pagination */
+.show-more-button {
+  display: block;
+  margin: 34px auto 8px;
+  padding: 12px 30px;
+  border: 1px solid var(--bex-purple);
+  border-radius: 30px;
+  background: transparent;
+  color: var(--bex-purple);
+  font: 600 13px "DM Sans", sans-serif;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.show-more-button:hover {
+  background: var(--bex-purple);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.show-more-button[hidden] { display: none; }
+
+/* Three destination cards on the home page */
+@media (min-width: 901px) {
+  .home-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
